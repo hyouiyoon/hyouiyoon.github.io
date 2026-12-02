@@ -184,6 +184,12 @@ h5 { margin-top: 14px; margin-bottom: 10px; }
 
 #### **Oral Presentations - Domestic (Korea)**
 <div style="margin-bottom:10px;">
+[DC9] <strong>Hyoui Yoon</strong> and Sangryun Lee, 
+"Deep Learning-Based Prediction of Structural Natural Frequencies Using CAD Geometry", 
+2026 Fall Annual Conference of KSNVE.
+</div>
+
+<div style="margin-bottom:10px;">
 [DC8] <strong>Hyoui Yoon</strong> and Sangryun Lee, 
 "Development of a Structural Analysis Surrogate Model Using CAD Boundary Representations", 
 2026 Academic Symposium of the Computational Structural Engineering Institute of Korea.
@@ -285,6 +291,11 @@ h5 { margin-top: 14px; margin-bottom: 10px; }
   <div>2026.08</div>
 </div>
 -->
+<div style="display:flex; justify-content:space-between; margin-bottom:10px;">
+  <div><strong>KTM Technology Best Student Paper Award</strong>, Korean Society for Noise and Vibration Engineering</div>
+  <div>2026.11</div>
+</div>
+
 <div style="display:flex; justify-content:space-between; margin-bottom:10px;">
   <div><strong>Excellent Presentation Award</strong>, Computational Structural Engineering Institute of Korea</div>
   <div>2026.11</div>
